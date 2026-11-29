@@ -1,0 +1,207 @@
+import type { MarginaliaPortfolioTemplateProps } from "@/components/ui/marginalia-portfolio-template"
+
+export const ROHIT_PORTFOLIO: MarginaliaPortfolioTemplateProps = {
+  name: "Rohit Baddelwar",
+  role: "Mechanical Engineer",
+  year: "2026",
+  location: "Pune, India",
+  title: "Portfolio",
+  docLabel: "Curriculum Vitae",
+  portrait: "/images/portrait.jpg?v=2",
+  traits: [
+    "analytical",
+    "detail-oriented",
+    "problem solver",
+    "team player",
+    "curious",
+    "disciplined",
+  ],
+  greeting: "Hello.",
+  bio:
+    "I'm Rohit Sanjay Baddelwar, a Mechanical Engineering graduate based in Pune with technical proficiency in *AutoCAD and Autodesk Revit*. I'm drawn to engineering design, drafting, and construction projects — combining [MEP building modelling] and engineering drawing interpretation with internship exposure to lathe operations and quality inspection. I bring analytical thinking, clear communication, and a strong willingness to contribute to [multidisciplinary engineering projects].",
+  educationIntro:
+    "B.E. in Mechanical Engineering (2020 – 2026) at Dr. D.Y. Patil Institute of Technology, Pune, paired with specialized AutoCAD & Revit MEP training.",
+  education: [
+    {
+      title: "B.E. in Mechanical Engineering",
+      place: "Dr. D.Y. Patil Institute of Technology, Pune",
+      period: "Mar 2020 – May 2026",
+      circled: true,
+    },
+    {
+      title: "AutoCAD & Revit for MEP Building Modelling",
+      place: "Envision Computer Training Institute, Pune",
+      period: "Courses & Training",
+      circled: true,
+    },
+    {
+      title: "Junior College",
+      place: "Atulesh Convent Junior College, Nagpur",
+      period: "May 2017 – May 2019",
+    },
+    {
+      title: "High School",
+      place: "Shri Vishwashanti High School, Andhra Pradesh",
+      period: "Mar 2006 – May 2017",
+    },
+  ],
+  cvUrl: "mailto:rohitbaddelwar162@gmail.com",
+  cvNote: "email me for full CV",
+  languages: [],
+  tools: [
+    {
+      name: "AutoCAD",
+      mark: "CAD",
+      bg: "#b8232f",
+      fg: "#ffffff",
+      note: "2D technical drafting & engineering drawings",
+    },
+    {
+      name: "Autodesk Revit",
+      mark: "Rvt",
+      bg: "#185abd",
+      fg: "#ffffff",
+      note: "building modelling & BIM documentation",
+    },
+    {
+      name: "Revit MEP",
+      mark: "MEP",
+      bg: "#0f4c5c",
+      fg: "#ffffff",
+      note: "mechanical, electrical & plumbing systems",
+    },
+    {
+      name: "Lathe Operations",
+      mark: "Lth",
+      bg: "#2b2b2e",
+      fg: "#ecebe7",
+      note: "turning & manufacturing at Aditi Automation",
+    },
+    {
+      name: "Quality Inspection",
+      mark: "QA",
+      bg: "#3b6e52",
+      fg: "#ffffff",
+      note: "material spec verification & standards",
+    },
+  ],
+  toolNote: "hover a tool to inspect",
+  books: [
+    { title: "Engineering Drawing", color: "#2b3a55" },
+    { title: "MEP Building Systems", color: "#3b6e52" },
+    { title: "Manufacturing Processes", color: "#c9473b" },
+    { title: "AutoCAD & Revit Guide", color: "#ecebe7" },
+    { title: "Quality & Metrology", color: "#1f1f21" },
+  ],
+  booksNote: "on the drafting desk",
+  skillsIntro:
+    "Combining CAD/BIM drafting and MEP building modelling with practical shop-floor experience in lathe operations, quality inspection, and material specification verification.",
+  skills: [
+    "AutoCAD",
+    "Autodesk Revit",
+    "MEP Building Modelling",
+    "Technical Drafting",
+    "Engineering Drawing Interpretation",
+    "Technical Documentation",
+    "Quality Inspection",
+    "Material Specification Verification",
+    "Team Collaboration",
+    "Communication",
+    "Analytical Problem-Solving",
+    "Attention to Detail",
+  ],
+  projectsNote: "Academic work, internship & MEP training",
+  projects: [
+    {
+      name: "Terracotta AC",
+      tagline: "Evaporative cooling without refrigerants.",
+      kind: "Academic Project · Sustainable HVAC",
+      year: "2026",
+      summary:
+        "Developed a sustainable terracotta-based evaporative cooling system engineered to reduce ambient temperature by up to 6°C. By pairing [terracotta's natural porous properties] with integrated water circulation and airflow mechanisms, the system delivers *energy-efficient cooling* that operates without conventional refrigerants or compressors.",
+      challenge:
+        "Achieve reliable ambient temperature reduction using natural evaporative cooling with zero compressors or chemical refrigerants.",
+      note: "natural porous clay + water & airflow",
+      stats: [
+        { value: 6, suffix: "°C", label: "ambient temperature reduction" },
+        { value: 100, suffix: "%", label: "refrigerant & compressor free" },
+      ],
+      images: [
+        "/images/hvac-terracotta-cad.jpg",
+        "/images/terracotta-cooling.jpg",
+        "/images/terracotta-texture.jpg",
+      ],
+      screens: ["feed", "cover", "detail"],
+      accent: "#c85a32",
+      tone: "paper",
+      tag: "academic project",
+    },
+    {
+      name: "Aditi Automation",
+      tagline: "Lathe operations & quality inspection.",
+      kind: "Internship · Pune, Maharashtra",
+      year: "Jan – Feb 2023",
+      summary:
+        "Completed mechanical engineering internship training involving [lathe machine operations] and industrial manufacturing processes. Participated in quality inspection and verification of material specifications against product requirements, while reviewing *engineering drawings and technical documentation* to support production standards.",
+      challenge:
+        "Verify component specifications, tolerances, and material quality against production drawings and customer standards.",
+      note: "shop-floor turning & QA checks",
+      stats: [
+        { value: 2, suffix: " mo", label: "industrial internship in Pune" },
+      ],
+      images: [
+        "/images/lathe-workshop.jpg",
+        "/images/quality-inspection.jpg",
+        "/images/autocad-drafting.jpg",
+      ],
+      screens: ["feed", "detail", "cover"],
+      accent: "#3d5a80",
+      tone: "night",
+      tag: "internship",
+    },
+    {
+      name: "MEP Building",
+      tagline: "AutoCAD & Revit MEP modelling.",
+      kind: "Courses & Training · Envision, Pune",
+      year: "CAD & BIM",
+      summary:
+        "Completed practical training in *AutoCAD and Revit for MEP Building Modelling* at Envision Computer Training Institute, Pune. Focused on technical drafting, 3D building modelling, and understanding coordinated [mechanical, electrical, and plumbing systems] for construction projects.",
+      challenge:
+        "Translate technical drawings into coordinated mechanical, electrical, and plumbing building models.",
+      note: "mechanical, electrical & plumbing",
+      images: [
+        "/images/revit-mep-3d.jpg",
+        "/images/mep-plant-room.jpg",
+        "/images/autocad-mep-dark.jpg",
+      ],
+      screens: ["feed", "cover", "detail"],
+      accent: "#2a7b6f",
+      tone: "paper",
+      tag: "cad & bim",
+    },
+  ],
+  factsNote: "highlights straight from the CV",
+  facts: [
+    { doodle: "plant", text: "Engineered a terracotta cooler dropping temp by up to 6°C" },
+    { doodle: "globe", text: "Educated across Andhra Pradesh, Nagpur & Pune" },
+    { doodle: "book", text: "B.E. Mechanical Engineering at Dr. D.Y. Patil Institute" },
+    { doodle: "pencil", text: "Trained in AutoCAD & Revit MEP at Envision, Pune" },
+    { doodle: "dumbbell", text: "Hands-on lathe & quality inspection at Aditi Automation" },
+    { doodle: "heart", text: "Focused on sustainable design & precise execution" },
+  ],
+  thanks: "Thank you",
+  email: "rohitbaddelwar162@gmail.com",
+  links: [
+    { label: "Email Rohit", href: "mailto:rohitbaddelwar162@gmail.com" },
+    { label: "+91 7559480361", href: "tel:+917559480361" },
+  ],
+  letter:
+    "Thank you for taking the time to look through my engineering portfolio and curriculum vitae.\n\nWith a foundation in Mechanical Engineering, AutoCAD and Revit MEP building modelling, and hands-on shop-floor experience in lathe operations and quality inspection, I'm eager to learn and contribute to multidisciplinary design, drafting, and construction teams.\n\nIf you're looking for a detail-oriented mechanical graduate who cares about clean documentation and practical engineering, I'd love to connect.",
+  signature: "Rohit Sanjay Baddelwar",
+  colors: {
+    paper: "#ecebe7",
+    night: "#2b2b2e",
+    ink: "#242426",
+    pen: "#7d84ef",
+  },
+}
